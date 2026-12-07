@@ -6,10 +6,10 @@ issuer_mint,robinhood,False,
 issuer_mint,coinbase,False,
 issuer_mint,reality_bitget,False,
 issuer_mint,bstocks_binance,False,
-perp_book,hyperliquid-xyz,True,xyz:ANT live OI $395M
-perp_book,hyperliquid-io,True,io:ANTH valuation-unit perp
-perp_book,hyperliquid-para,True,para:ANTH share-price perp
-perp_book,hyperliquid-vntl,False,"vntl:ANTHROPIC listed, OI=0"
+perp_book,hyperliquid-xyz,True,xyz:ANT live OI $395M (as of 2026-12-07; Nov daily tape showed ANT on ~12 venues from Nov 21)
+perp_book,hyperliquid-io,True,io:ANTH valuation-unit perp (2026-12-07)
+perp_book,hyperliquid-para,True,para:ANTH share-price perp (2026-12-07)
+perp_book,hyperliquid-vntl,False,"vntl:ANTHROPIC listed, OI=0 (2026-12-07)"
 perp_book,aftermath,False,
 perp_book,arcus,False,
 perp_book,aster,False,

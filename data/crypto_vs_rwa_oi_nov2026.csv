@@ -2,6 +2,6 @@ bucket,label,oi_usd_m,window,note,vs_majors_pct,vs_btc_pct
 all_panel_feeds_nov,All perp feeds (Nov monthly),15608.598234081239,2026-11 monthly avg,crypto + RWA + other; feed-level sum,194.93481645676528,429.7913028689424
 majors_crypto_nov,Crypto majors (10 bases),8007.085916098051,2026-11 monthly avg,BTC ETH SOL XRP DOGE BNB HYPE ADA LINK AVAX,100.0,220.47949703446952
 btc_panel_nov,BTC across venues,3631.669168242992,2026-11 monthly avg,lighter* consolidated,45.355691275169285,100.0
-equity_rwa_shelf_nov,Equity / stock-perp shelf,2534.5687850171125,2026-11 monthly avg,from equity_perps_nov2026,31.6540725499326,69.79073994901748
-equity_rwa_snapshot,Equity RWA names (snapshot),1711.7328374900003,2026-11-18 snapshot,sum across underlyings excl commodities,21.377725372580343,47.133501378875316
-commodity_snapshot,Commodity perps (snapshot),603.444104,2026-11-18 snapshot,XAU XAG primarily,7.5363760339674934,16.616163974317832
+equity_perps_shelf_nov,Stock+commodity shelf (equity_perps),2534.5687850171125,2026-11 monthly avg,NOT equities-only — includes gold/oil/etc on those venues,31.6540725499326,69.79073994901748
+equity_names_snapshot,Equity RWA names (snapshot),1711.7328374900003,2026-11-18 snapshot,sum across underlyings excl commodities; ~21% majors / ~47% BTC,21.377725372580343,47.133501378875316
+commodity_snapshot,Commodity perps (snapshot),603.444104,2026-11-18 snapshot,XAU XAG primarily (Brent may sit elsewhere in daily grid),7.5363760339674934,16.616163974317832
