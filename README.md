@@ -6,7 +6,8 @@ Publish pack for tensorsoft.tech field note.
 - `study.md` — article (publish-oriented; **gitignored** — kept local / shipped to the site separately)
 - `data/*.csv` — numbers behind every table (site-safe: aggregates only, no raw tick)
 - `charts/*.png` — figures referenced from the study
-- `MANIFEST.sha256` — checksums for `data/`, `charts/`, and this README (not `study.md`)
+- `scripts/make_addenda.py` — rebuilds the BTC price file, carry-after-fees table, Oct-vs-Nov table and `funding_vs_btc_price.png` (matplotlib; `--offline` skips the Coinbase call)
+- `MANIFEST.sha256` — checksums for `data/`, `charts/`, `scripts/`, and this README (not `study.md`)
 
 ## Window
 2026-11-01 → 2026-11-30 UTC. 26 feeds, **3,636 feed-markets** in `venue_summary` (a market on two feeds counts twice), 5.3M snapshots.
@@ -21,7 +22,7 @@ Publish pack for tensorsoft.tech field note.
 wk1 = Nov 1–7 · wk2 = Nov 8–14 · wk3 = Nov 15–21 · wk4 = Nov 22–30
 
 ## Note on class names
-In `daily_rwa_vs_crypto_nov2026.csv`, class `rwa_commodity` = **full RWA shelf (tokenized equities + commodities)**, not commodities alone. Same mix in `equity_perps_nov2026.csv`.
+In `daily_rwa_vs_crypto_nov2026.csv`, class `rwa_commodity` = **full RWA shelf (tokenized equities + commodities)**, not commodities alone. Same mix in `equity_perps_nov2026.csv` (OI column `oi_usd` is in USD).
 
 ## Free vs paid (site policy)
 | Data | Site |
@@ -30,4 +31,5 @@ In `daily_rwa_vs_crypto_nov2026.csv`, class `rwa_commodity` = **full RWA shelf (
 | Full tick history, per-market hourly, lookbacks > 90d | API (free = latest, paid = depth) |
 
 ## Related
-- `../tokenized-equities-issuer-perp-map/` — equity book list / issuer map used for RWA coverage
+- `../tokenized-equities-issuer-perp-map/` — equity book list / issuer map used for RWA coverage (not yet on the site)
+- Predecessor: https://tensorsoft.tech/research/perp-funding-rates-7-day-study (Oct 23–30 week; compared in study §2.3)
