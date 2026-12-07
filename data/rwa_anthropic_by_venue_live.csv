@@ -1,0 +1,5 @@
+platform,market,market_raw,open_interest_coins,mark_price,open_interest_usd,funding_1h,funding_rate_apr,max_leverage
+hyperliquid-xyz,ANT,xyz:ANT,3382894.639999998,116.64,394580830.80959976,-3.1659e-06,-0.027733284,10
+hyperliquid-io,ANTH,io:ANTH,19423.058,2055.8,39929922.63640001,6.25e-06,0.05475000000000001,15
+hyperliquid-para,ANTH,para:ANTH,3100.938,116.6,361569.3708,-4.83808e-05,-0.423815808,10
+hyperliquid-vntl,ANTHROPIC,vntl:ANTHROPIC,0.0,1619.3,0.0,0.0,0.0,3

@@ -1,0 +1,34 @@
+layer,platform,has_anthropic,detail
+issuer_mint,backpack,True,ANT.US mint exists; mint_open=False as of issuer catalog
+issuer_mint,xstocks,False,
+issuer_mint,ondo,False,
+issuer_mint,robinhood,False,
+issuer_mint,coinbase,False,
+issuer_mint,reality_bitget,False,
+issuer_mint,bstocks_binance,False,
+perp_book,hyperliquid-xyz,True,xyz:ANT live OI $395M
+perp_book,hyperliquid-io,True,io:ANTH valuation-unit perp
+perp_book,hyperliquid-para,True,para:ANTH share-price perp
+perp_book,hyperliquid-vntl,False,"vntl:ANTHROPIC listed, OI=0"
+perp_book,aftermath,False,
+perp_book,arcus,False,
+perp_book,aster,False,
+perp_book,bluefin,False,
+perp_book,bulk,False,
+perp_book,derive,False,
+perp_book,edgex,False,
+perp_book,extended,False,
+perp_book,gmx-arbitrum,False,
+perp_book,gmx-solana,False,
+perp_book,grvt,False,
+perp_book,lighter,False,
+perp_book,lighter-robinhood,False,
+perp_book,nado,False,
+perp_book,ondo,False,
+perp_book,pacifica,False,
+perp_book,phoenix,False,
+perp_book,polymarket-perps,False,
+perp_book,sodex,False,
+perp_book,variational,False,
+perp_book,hyperliquid,False,
+perp_book,hyperliquid-mkts,False,
